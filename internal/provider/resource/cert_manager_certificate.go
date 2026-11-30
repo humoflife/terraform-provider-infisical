@@ -4,9 +4,9 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	infisical "github.com/humoflife/terraform-provider-infisical/internal/client"
 	"math"
 	"strings"
-	infisical "terraform-provider-infisical/internal/client"
 	"time"
 
 	"github.com/hashicorp/terraform-plugin-framework-validators/int64validator"
@@ -27,7 +27,7 @@ import (
 	"github.com/hashicorp/terraform-plugin-framework/types"
 	"github.com/hashicorp/terraform-plugin-log/tflog"
 
-	infisicalerrors "terraform-provider-infisical/internal/errors"
+	infisicalerrors "github.com/humoflife/terraform-provider-infisical/internal/errors"
 )
 
 var (

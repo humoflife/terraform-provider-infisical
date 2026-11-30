@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"strings"
 
-	infisicaltf "terraform-provider-infisical/internal/pkg/terraform"
+	infisicaltf "github.com/humoflife/terraform-provider-infisical/internal/pkg/terraform"
 
 	"github.com/hashicorp/terraform-plugin-framework-validators/int64validator"
 	"github.com/hashicorp/terraform-plugin-framework-validators/setvalidator"
