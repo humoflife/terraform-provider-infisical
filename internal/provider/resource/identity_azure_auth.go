@@ -261,6 +261,10 @@ func (r *IdentityAzureAuthResource) Read(ctx context.Context, req resource.ReadR
 		}
 	}
 
+	// Refresh the ID from the API, so that a state with a stale or
+	// placeholder ID gets the ID of the auth method.
+	state.ID = types.StringValue(identityAzureAuth.ID)
+
 	updateAzureAuthTerraformStateByApi(ctx, resp.Diagnostics, &state, &identityAzureAuth)
 	diags = resp.State.Set(ctx, &state)
 	resp.Diagnostics.Append(diags...)
