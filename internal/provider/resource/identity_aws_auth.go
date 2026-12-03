@@ -268,6 +268,10 @@ func (r *IdentityAwsAuthResource) Read(ctx context.Context, req resource.ReadReq
 		}
 	}
 
+	// Refresh the ID from the API, so that a state with a stale or
+	// placeholder ID gets the ID of the auth method.
+	state.ID = types.StringValue(identityAwsAuth.ID)
+
 	updateAwsAuthTerraformStateFromApi(ctx, resp.Diagnostics, &state, &identityAwsAuth)
 	diags = resp.State.Set(ctx, &state)
 	resp.Diagnostics.Append(diags...)

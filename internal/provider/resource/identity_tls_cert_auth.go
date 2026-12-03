@@ -307,6 +307,10 @@ func (r *IdentityTlsCertAuthResource) Read(ctx context.Context, req resource.Rea
 		}
 	}
 
+	// Refresh the ID from the API, so that a state with a stale or
+	// placeholder ID gets the ID of the auth method.
+	state.ID = types.StringValue(identityTlsCertAuth.ID)
+
 	updateTlsCertAuthTerraformStateFromApi(ctx, resp.Diagnostics, &state, &identityTlsCertAuth)
 	if resp.Diagnostics.HasError() {
 		return

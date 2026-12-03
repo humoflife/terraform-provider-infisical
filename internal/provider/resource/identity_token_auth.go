@@ -232,6 +232,10 @@ func (r *IdentityTokenAuthResource) Read(ctx context.Context, req resource.ReadR
 		}
 	}
 
+	// Refresh the ID from the API, so that a state with a stale or
+	// placeholder ID gets the ID of the auth method.
+	state.ID = types.StringValue(identityTokenAuth.ID)
+
 	updateTokenAuthStateByApi(ctx, resp.Diagnostics, &state, &identityTokenAuth)
 	diags = resp.State.Set(ctx, &state)
 	resp.Diagnostics.Append(diags...)

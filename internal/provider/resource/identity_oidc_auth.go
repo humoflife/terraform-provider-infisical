@@ -464,6 +464,10 @@ func (r *IdentityOidcAuthResource) Read(ctx context.Context, req resource.ReadRe
 		}
 	}
 
+	// Refresh the ID from the API, so that a state with a stale or
+	// placeholder ID gets the ID of the auth method.
+	state.ID = types.StringValue(identityOidcAuth.ID)
+
 	updateOidcAuthStateByApi(ctx, resp.Diagnostics, &state, &identityOidcAuth)
 	diags = resp.State.Set(ctx, &state)
 	resp.Diagnostics.Append(diags...)
