@@ -3,9 +3,9 @@ package resource
 import (
 	"context"
 	"fmt"
-	infisical "terraform-provider-infisical/internal/client"
-	infisicaltf "terraform-provider-infisical/internal/pkg/terraform"
-	"terraform-provider-infisical/internal/pkg/validators"
+	infisical "github.com/humoflife/terraform-provider-infisical/internal/client"
+	infisicaltf "github.com/humoflife/terraform-provider-infisical/internal/pkg/terraform"
+	"github.com/humoflife/terraform-provider-infisical/internal/pkg/validators"
 	"time"
 
 	"github.com/hashicorp/go-uuid"

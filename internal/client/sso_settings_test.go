@@ -6,7 +6,7 @@ import (
 	"reflect"
 	"testing"
 
-	infisicalerrors "terraform-provider-infisical/internal/errors"
+	infisicalerrors "github.com/humoflife/terraform-provider-infisical/internal/errors"
 )
 
 const ssoSettingsJSON = `{"ssoSettings":{"orgId":"o1","authEnforced":true,"googleSsoAuthEnforced":false,"bypassOrgAuthEnabled":true,"ssoMfaTrust":"signal"}}`

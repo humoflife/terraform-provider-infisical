@@ -8,8 +8,8 @@ import (
 	"regexp"
 	"strings"
 
-	infisical "terraform-provider-infisical/internal/client"
-	infisicalerrors "terraform-provider-infisical/internal/errors"
+	infisical "github.com/humoflife/terraform-provider-infisical/internal/client"
+	infisicalerrors "github.com/humoflife/terraform-provider-infisical/internal/errors"
 
 	"github.com/hashicorp/go-uuid"
 	"github.com/hashicorp/terraform-plugin-framework-validators/int64validator"

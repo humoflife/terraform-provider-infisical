@@ -3,9 +3,9 @@ package infisicalclient
 import (
 	"encoding/json"
 	"fmt"
+	"github.com/humoflife/terraform-provider-infisical/internal/errors"
 	"net/http"
 	"strings"
-	"terraform-provider-infisical/internal/errors"
 
 	"github.com/go-resty/resty/v2"
 )

@@ -2,7 +2,7 @@ package infisicalclient
 
 import (
 	"fmt"
-	"terraform-provider-infisical/internal/errors"
+	"github.com/humoflife/terraform-provider-infisical/internal/errors"
 )
 
 // The Gateway-based Microsoft ADCS CA (CA type "adcs"). The older Azure ADCS web-enrollment CA

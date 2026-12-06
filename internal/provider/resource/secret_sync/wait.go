@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"time"
 
-	infisical "terraform-provider-infisical/internal/client"
+	infisical "github.com/humoflife/terraform-provider-infisical/internal/client"
 )
 
 const (

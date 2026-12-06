@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	infisical "terraform-provider-infisical/internal/client"
-	"terraform-provider-infisical/internal/pkg/customtypes"
+	infisical "github.com/humoflife/terraform-provider-infisical/internal/client"
+	"github.com/humoflife/terraform-provider-infisical/internal/pkg/customtypes"
 
 	"github.com/go-resty/resty/v2"
 	"github.com/hashicorp/terraform-plugin-framework/resource"

@@ -2,8 +2,8 @@ package resource
 
 import (
 	"context"
+	"github.com/humoflife/terraform-provider-infisical/internal/pkg/customtypes"
 	"strings"
-	"terraform-provider-infisical/internal/pkg/customtypes"
 	"testing"
 
 	"github.com/hashicorp/terraform-plugin-framework/diag"

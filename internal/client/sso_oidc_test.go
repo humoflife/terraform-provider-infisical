@@ -8,7 +8,7 @@ import (
 	"reflect"
 	"testing"
 
-	infisicalerrors "terraform-provider-infisical/internal/errors"
+	infisicalerrors "github.com/humoflife/terraform-provider-infisical/internal/errors"
 )
 
 type requestRecorder struct {

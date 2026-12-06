@@ -4,11 +4,11 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	infisical "github.com/humoflife/terraform-provider-infisical/internal/client"
+	infisicaltf "github.com/humoflife/terraform-provider-infisical/internal/pkg/terraform"
 	"math/rand/v2"
 	"sort"
 	"strings"
-	infisical "terraform-provider-infisical/internal/client"
-	infisicaltf "terraform-provider-infisical/internal/pkg/terraform"
 	"time"
 
 	"github.com/hashicorp/go-uuid"

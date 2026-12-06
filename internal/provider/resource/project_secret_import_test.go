@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	infisical "terraform-provider-infisical/internal/client"
-	infisicalerrors "terraform-provider-infisical/internal/errors"
+	infisical "github.com/humoflife/terraform-provider-infisical/internal/client"
+	infisicalerrors "github.com/humoflife/terraform-provider-infisical/internal/errors"
 
 	"github.com/go-resty/resty/v2"
 	"github.com/hashicorp/terraform-plugin-framework/diag"

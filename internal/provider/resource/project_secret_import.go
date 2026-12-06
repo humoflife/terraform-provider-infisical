@@ -4,10 +4,10 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	infisical "github.com/humoflife/terraform-provider-infisical/internal/client"
+	infisicalerrors "github.com/humoflife/terraform-provider-infisical/internal/errors"
 	"net/http"
 	"strings"
-	infisical "terraform-provider-infisical/internal/client"
-	infisicalerrors "terraform-provider-infisical/internal/errors"
 
 	"github.com/hashicorp/terraform-plugin-framework-validators/stringvalidator"
 	"github.com/hashicorp/terraform-plugin-framework/path"

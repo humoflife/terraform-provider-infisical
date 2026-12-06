@@ -8,12 +8,12 @@ import (
 	"regexp"
 	"strings"
 
-	infisical "terraform-provider-infisical/internal/client"
-	infisicalerrors "terraform-provider-infisical/internal/errors"
-	"terraform-provider-infisical/internal/pkg/customtypes"
-	pkg "terraform-provider-infisical/internal/pkg/modifiers"
-	infisicalstrings "terraform-provider-infisical/internal/pkg/strings"
-	infisicaltf "terraform-provider-infisical/internal/pkg/terraform"
+	infisical "github.com/humoflife/terraform-provider-infisical/internal/client"
+	infisicalerrors "github.com/humoflife/terraform-provider-infisical/internal/errors"
+	"github.com/humoflife/terraform-provider-infisical/internal/pkg/customtypes"
+	pkg "github.com/humoflife/terraform-provider-infisical/internal/pkg/modifiers"
+	infisicalstrings "github.com/humoflife/terraform-provider-infisical/internal/pkg/strings"
+	infisicaltf "github.com/humoflife/terraform-provider-infisical/internal/pkg/terraform"
 
 	"github.com/hashicorp/go-uuid"
 	"github.com/hashicorp/terraform-plugin-framework-validators/int64validator"

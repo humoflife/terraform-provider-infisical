@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"testing"
 
-	infisicalerrors "terraform-provider-infisical/internal/errors"
+	infisicalerrors "github.com/humoflife/terraform-provider-infisical/internal/errors"
 )
 
 const samlConfigURL = "/api/v1/sso/saml/config"

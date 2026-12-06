@@ -8,10 +8,10 @@ import (
 	"regexp"
 	"strings"
 
-	infisical "terraform-provider-infisical/internal/client"
-	infisicalerrors "terraform-provider-infisical/internal/errors"
-	pkg "terraform-provider-infisical/internal/pkg/modifiers"
-	infisicaltf "terraform-provider-infisical/internal/pkg/terraform"
+	infisical "github.com/humoflife/terraform-provider-infisical/internal/client"
+	infisicalerrors "github.com/humoflife/terraform-provider-infisical/internal/errors"
+	pkg "github.com/humoflife/terraform-provider-infisical/internal/pkg/modifiers"
+	infisicaltf "github.com/humoflife/terraform-provider-infisical/internal/pkg/terraform"
 
 	"github.com/hashicorp/go-uuid"
 	"github.com/hashicorp/terraform-plugin-framework-validators/stringvalidator"

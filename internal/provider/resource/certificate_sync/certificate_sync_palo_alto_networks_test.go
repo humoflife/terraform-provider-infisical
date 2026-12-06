@@ -3,11 +3,11 @@ package resource
 import (
 	"context"
 	"encoding/json"
+	infisical "github.com/humoflife/terraform-provider-infisical/internal/client"
+	customtypes "github.com/humoflife/terraform-provider-infisical/internal/pkg/customtypes"
 	"reflect"
 	"sort"
 	"strings"
-	infisical "terraform-provider-infisical/internal/client"
-	customtypes "terraform-provider-infisical/internal/pkg/customtypes"
 	"testing"
 
 	"github.com/hashicorp/terraform-plugin-framework/attr"

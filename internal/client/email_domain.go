@@ -3,8 +3,8 @@ package infisicalclient
 import (
 	"context"
 	"fmt"
+	"github.com/humoflife/terraform-provider-infisical/internal/errors"
 	"net/http"
-	"terraform-provider-infisical/internal/errors"
 )
 
 const (
